@@ -3,43 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fireworx — Dry Firewood in Knysna | Wattle, Gum &amp; Blackwood</title>
-  <meta name="description" content="Fireworx supplies quality dry Wattle, Gum, and Blackwood firewood in Knysna. Order or enquire via WhatsApp on 082 353 4530 or email wood@fireworx.co.za." />
-  <meta property="og:title" content="Fireworx — Dry Firewood in Knysna" />
-  <meta property="og:description" content="Dry Wattle, Gum &amp; Blackwood firewood in Knysna. WhatsApp 082 353 4530 or email wood@fireworx.co.za." />
+  <title>Fireworx — Premium Dry Firewood in Knysna</title>
+  <meta name="description" content="Fireworx supplies premium dry firewood in Knysna — Wattle, Gum, and Blackwood, delivered. Call or WhatsApp 082 353 4530." />
+  <meta property="og:title" content="Fireworx — Premium Dry Firewood in Knysna" />
+  <meta property="og:description" content="Dry firewood — delivered in Knysna. Wattle, Gum &amp; Blackwood. WhatsApp or call 082 353 4530." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://fireworx.co.za/" />
-  <meta name="theme-color" content="#171412" />
+  <meta property="og:image" content="https://fireworx.co.za/assets/fireworx-logo.png" />
+  <meta name="theme-color" content="#ffffff" />
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23171412'/%3E%3Cpath d='M33.5 11C33.5 11 47 22.4 47 36.2C47 45.2 40.3 52 32 52C23.7 52 17 45.2 17 36.2C17 29.8 20.8 24.4 24.8 20.5C24.5 24.5 26.2 27.6 28.8 29C27.9 22.6 30.6 15.6 33.5 11Z' fill='%23D95B26'/%3E%3Cpath d='M32.4 29C32.4 29 39 34.4 39 40.8C39 45.1 35.9 48.5 32 48.5C28.1 48.5 25 45.1 25 40.8C25 37.8 26.7 35.3 28.8 33.6C28.7 35.5 29.6 37 30.9 37.7C30.4 34.7 31.3 31.3 32.4 29Z' fill='%23F5B971'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" href="assets/fireworx-mark.png" />
+  <link rel="apple-touch-icon" href="assets/fireworx-mark.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --bg: #f6f1e9;
-      --surface: #fdfaf5;
-      --surface-muted: #efe7db;
-      --ink: #1c1815;
-      --ink-muted: #5c5249;
-      --charcoal: #171412;
-      --charcoal-soft: #241f1c;
-      --ember: #cf5522;
-      --ember-hover: #b84617;
-      --ember-soft: #f4d6c4;
-      --gold: #eab367;
+      --bg: #ffffff;
+      --surface: #fafafa;
+      --ink: #131821;
+      --ink-muted: #525b68;
+      --orange: #e04d19;
+      --orange-hover: #c53f10;
+      --orange-soft: rgba(224, 77, 25, 0.08);
       --whatsapp: #1f9d55;
       --whatsapp-hover: #178244;
-      --border: rgba(28, 24, 21, 0.1);
-      --border-light: rgba(255, 245, 235, 0.12);
-      --radius-lg: 20px;
-      --radius-md: 14px;
-      --radius-pill: 999px;
-      --shadow-sm: 0 2px 10px rgba(23, 20, 18, 0.05);
-      --shadow-md: 0 14px 36px rgba(23, 20, 18, 0.09);
-      --max-w: 980px;
+      --border: #e6e8ec;
+      --max-w: 940px;
     }
 
     *, *::before, *::after {
@@ -53,21 +45,13 @@
 
     body {
       margin: 0;
-      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       color: var(--ink);
       background-color: var(--bg);
-      line-height: 1.6;
-    }
-
-    h1, h2, h3 {
-      font-family: "Fraunces", Georgia, serif;
-      margin: 0;
-      letter-spacing: -0.02em;
-      line-height: 1.12;
-    }
-
-    p {
-      margin: 0;
+      line-height: 1.55;
     }
 
     a {
@@ -75,74 +59,123 @@
       text-decoration: none;
     }
 
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
     .container {
       width: 100%;
       max-width: var(--max-w);
       margin: 0 auto;
-      padding: 0 24px;
+      padding: 0 28px;
     }
 
-    /* Header & Hero */
-    .hero-wrap {
-      position: relative;
-      background-color: var(--charcoal);
-      color: #f8f3ec;
-      overflow: hidden;
+    /* Business-Card Hero */
+    .card-hero {
+      padding: 72px 0 56px;
     }
 
-    .hero-wrap::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background:
-        radial-gradient(circle at 82% 24%, rgba(207, 85, 34, 0.28), transparent 46%),
-        radial-gradient(circle at 18% 92%, rgba(234, 179, 103, 0.12), transparent 44%);
-      pointer-events: none;
-    }
-
-    .topbar {
-      position: relative;
-      z-index: 2;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 22px 0;
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 11px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      font-size: 0.95rem;
-      text-transform: uppercase;
-    }
-
-    .brand-mark {
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      background: rgba(207, 85, 34, 0.14);
-      border: 1px solid rgba(207, 85, 34, 0.35);
+    .card-grid {
       display: grid;
-      place-items: center;
-      flex-shrink: 0;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 64px;
+      align-items: center;
     }
 
-    .nav-actions {
+    .logo-col {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .brand-logo {
+      display: block;
+      width: 100%;
+      max-width: 390px;
+      height: auto;
+      user-select: none;
+    }
+
+    .info-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .kicker {
+      font-size: 0.98rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin: 0 0 14px;
+    }
+
+    .short-rule {
+      width: 88px;
+      height: 2px;
+      background-color: var(--orange);
+      border-radius: 2px;
+      margin-bottom: 30px;
+    }
+
+    .details-list {
+      list-style: none;
+      margin: 0 0 28px;
+      padding: 0;
+      display: grid;
+      gap: 16px;
+      width: 100%;
+    }
+
+    .details-list li {
       display: flex;
       align-items: center;
       gap: 16px;
+      font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      line-height: 1.2;
+      color: var(--ink);
     }
 
-    .nav-location {
-      font-size: 0.875rem;
-      color: rgba(248, 243, 236, 0.68);
-      display: inline-flex;
+    .details-list a:hover {
+      color: var(--orange);
+    }
+
+    .detail-icon {
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      color: var(--orange);
+    }
+
+    /* Signature two-tone horizontal line from the business card */
+    .split-rule {
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(to right, var(--orange) 0%, var(--orange) 24%, var(--ink) 24%, var(--ink) 100%);
+      margin-bottom: 18px;
+    }
+
+    .tagline {
+      margin: 0 0 28px;
+      font-size: 1.06rem;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
       align-items: center;
-      gap: 6px;
+      width: 100%;
     }
 
     .btn {
@@ -151,13 +184,13 @@
       justify-content: center;
       gap: 9px;
       font-family: inherit;
-      font-weight: 600;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
+      font-weight: 700;
       padding: 13px 22px;
-      border-radius: var(--radius-pill);
-      border: 1px solid transparent;
+      border-radius: 10px;
+      border: 1.5px solid transparent;
       cursor: pointer;
-      transition: transform 140ms ease, background-color 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+      transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, transform 140ms ease;
       white-space: nowrap;
     }
 
@@ -165,240 +198,88 @@
       transform: translateY(1px);
     }
 
-    .btn-sm {
-      font-size: 0.85rem;
-      padding: 9px 16px;
-    }
-
     .btn-whatsapp {
       background-color: var(--whatsapp);
       color: #ffffff;
-      box-shadow: 0 8px 22px rgba(31, 157, 85, 0.28);
     }
 
     .btn-whatsapp:hover {
       background-color: var(--whatsapp-hover);
-      transform: translateY(-1px);
     }
 
-    .btn-ghost-light {
-      background-color: rgba(255, 248, 240, 0.06);
-      color: #f8f3ec;
-      border-color: rgba(255, 248, 240, 0.2);
-    }
-
-    .btn-ghost-light:hover {
-      background-color: rgba(255, 248, 240, 0.13);
-      border-color: rgba(255, 248, 240, 0.34);
-    }
-
-    .btn-subtle {
-      background-color: var(--surface-muted);
+    .btn-outline {
+      background-color: #ffffff;
       color: var(--ink);
-      border-color: var(--border);
+      border-color: var(--ink);
     }
 
-    .btn-subtle:hover {
-      background-color: #e6dac8;
+    .btn-outline:hover {
+      border-color: var(--orange);
+      color: var(--orange);
     }
 
-    .hero {
-      position: relative;
-      z-index: 2;
-      padding: 68px 0 76px;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 40px;
-      align-items: center;
+    /* Simple Wood Varieties Strip */
+    .wood-section {
+      padding: 40px 0 68px;
+      border-top: 1px solid var(--border);
     }
 
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 18px;
-    }
-
-    .eyebrow-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--ember);
-      box-shadow: 0 0 0 4px rgba(207, 85, 34, 0.24);
-    }
-
-    .hero h1 {
-      font-size: clamp(2.35rem, 5vw, 3.6rem);
-      font-weight: 600;
-      color: #fbf7f1;
-      margin-bottom: 18px;
-    }
-
-    .hero-copy {
-      font-size: 1.08rem;
-      color: rgba(248, 243, 236, 0.78);
-      max-width: 50ch;
-      margin-bottom: 30px;
-    }
-
-    .hero-ctas {
+    .wood-header {
       display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
       flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
+      margin-bottom: 24px;
     }
 
-    .hero-card {
-      background: rgba(255, 248, 240, 0.05);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-lg);
-      padding: 26px;
-      backdrop-filter: blur(8px);
-    }
-
-    .hero-card-title {
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.13em;
+    .wood-kicker {
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: rgba(248, 243, 236, 0.56);
-      margin-bottom: 16px;
-    }
-
-    .quick-list {
-      list-style: none;
+      color: var(--orange);
       margin: 0;
-      padding: 0;
-      display: grid;
-      gap: 14px;
     }
 
-    .quick-list li {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--border-light);
-      font-size: 0.94rem;
-    }
-
-    .quick-list li:last-child {
-      padding-bottom: 0;
-      border-bottom: none;
-    }
-
-    .quick-label {
-      color: rgba(248, 243, 236, 0.62);
-      white-space: nowrap;
-    }
-
-    .quick-value {
-      font-weight: 600;
-      color: #fbf7f1;
-      text-align: right;
-    }
-
-    /* Sections */
-    section {
-      padding: 68px 0;
-    }
-
-    .section-head {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 20px;
-      margin-bottom: 30px;
-      flex-wrap: wrap;
-    }
-
-    .section-kicker {
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.13em;
-      text-transform: uppercase;
-      color: var(--ember);
-      margin-bottom: 8px;
-    }
-
-    .section-head h2 {
-      font-size: clamp(1.7rem, 3.2vw, 2.35rem);
-      font-weight: 600;
-    }
-
-    .section-sub {
+    .wood-note {
+      font-size: 0.9rem;
       color: var(--ink-muted);
-      max-width: 42ch;
-      font-size: 0.96rem;
+      margin: 0;
     }
 
-    /* Wood Cards */
     .wood-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
+      gap: 18px;
     }
 
     .wood-card {
-      background: var(--surface);
+      background-color: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 26px;
-      box-shadow: var(--shadow-sm);
+      border-radius: 12px;
+      padding: 22px 22px 20px;
       display: flex;
       flex-direction: column;
-      transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
+      transition: border-color 150ms ease, transform 150ms ease;
     }
 
     .wood-card:hover {
-      transform: translateY(-3px);
-      box-shadow: var(--shadow-md);
-      border-color: rgba(207, 85, 34, 0.28);
+      border-color: rgba(224, 77, 25, 0.45);
+      transform: translateY(-2px);
     }
 
-    .wood-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 18px;
-    }
-
-    .wood-ring {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      background: var(--surface-muted);
-      display: grid;
-      place-items: center;
-      color: var(--ember);
-    }
-
-    .dry-badge {
-      font-size: 0.74rem;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-      padding: 5px 10px;
-      border-radius: var(--radius-pill);
-      background: rgba(207, 85, 34, 0.1);
-      color: #a63d12;
-    }
-
-    .wood-card h3 {
-      font-size: 1.4rem;
-      font-weight: 600;
-      margin-bottom: 10px;
+    .wood-card h2 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin: 0 0 8px;
+      color: var(--ink);
     }
 
     .wood-card p {
+      font-size: 0.88rem;
       color: var(--ink-muted);
-      font-size: 0.94rem;
-      margin-bottom: 22px;
+      margin: 0 0 16px;
       flex-grow: 1;
     }
 
@@ -406,451 +287,198 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--ember);
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--orange);
     }
 
     .wood-link:hover {
-      color: var(--ember-hover);
+      color: var(--orange-hover);
       text-decoration: underline;
       text-underline-offset: 4px;
     }
 
-    /* Contact Section */
-    .contact-section {
-      padding-top: 8px;
-      padding-bottom: 80px;
-    }
-
-    .contact-panel {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 36px;
-      box-shadow: var(--shadow-md);
-      display: grid;
-      grid-template-columns: 1fr 1.15fr;
-      gap: 36px;
-      align-items: center;
-    }
-
-    .contact-intro h2 {
-      font-size: clamp(1.65rem, 3vw, 2.2rem);
-      font-weight: 600;
-      margin-bottom: 12px;
-    }
-
-    .contact-intro p {
-      color: var(--ink-muted);
-      font-size: 0.97rem;
-      margin-bottom: 22px;
-    }
-
-    .location-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--ink);
-      background: var(--surface-muted);
-      padding: 8px 14px;
-      border-radius: var(--radius-pill);
-    }
-
-    .contact-cards {
-      display: grid;
-      gap: 14px;
-    }
-
-    .contact-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      padding: 18px 20px;
-      border-radius: var(--radius-md);
-      background: var(--bg);
-      border: 1px solid var(--border);
-      flex-wrap: wrap;
-    }
-
-    .contact-info {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      min-width: 0;
-    }
-
-    .contact-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-    }
-
-    .contact-icon.wa {
-      background: rgba(31, 157, 85, 0.13);
-      color: var(--whatsapp);
-    }
-
-    .contact-icon.mail {
-      background: rgba(207, 85, 34, 0.12);
-      color: var(--ember);
-    }
-
-    .contact-label {
-      font-size: 0.78rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--ink-muted);
-      margin-bottom: 2px;
-    }
-
-    .contact-value {
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: var(--ink);
-      word-break: break-word;
-    }
-
-    .contact-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .copy-btn {
-      font-family: inherit;
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--ink-muted);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-pill);
-      padding: 8px 13px;
-      cursor: pointer;
-      transition: background-color 140ms ease, color 140ms ease;
-    }
-
-    .copy-btn:hover {
-      background: var(--surface-muted);
-      color: var(--ink);
-    }
-
-    /* Footer */
+    /* Minimal Footer */
     footer {
       border-top: 1px solid var(--border);
-      padding: 26px 0 36px;
+      padding: 22px 0;
+      font-size: 0.82rem;
       color: var(--ink-muted);
-      font-size: 0.86rem;
     }
 
     .footer-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 12px;
       flex-wrap: wrap;
     }
 
+    .footer-inner a:hover {
+      color: var(--orange);
+    }
+
     /* Responsive */
-    @media (max-width: 860px) {
-      .hero {
+    @media (max-width: 820px) {
+      .card-hero {
+        padding: 48px 0 44px;
+      }
+
+      .card-grid {
         grid-template-columns: 1fr;
-        padding: 48px 0 56px;
-        gap: 30px;
+        gap: 36px;
+      }
+
+      .brand-logo {
+        max-width: 280px;
       }
 
       .wood-grid {
         grid-template-columns: 1fr;
       }
-
-      .contact-panel {
-        grid-template-columns: 1fr;
-        padding: 26px;
-        gap: 24px;
-      }
     }
 
-    @media (max-width: 540px) {
-      .nav-location {
-        display: none;
+    @media (max-width: 560px) {
+      .container {
+        padding: 0 20px;
       }
 
-      .hero-ctas .btn {
+      .wood-header {
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .cta-row {
+        flex-direction: column;
+      }
+
+      .cta-row .btn {
         width: 100%;
-      }
-
-      .contact-row {
-        padding: 16px;
-      }
-
-      .contact-actions {
-        width: 100%;
-      }
-
-      .contact-actions .btn {
-        flex: 1;
       }
     }
   </style>
 </head>
 <body>
 
-  <header class="hero-wrap">
-    <div class="container">
-      <nav class="topbar" aria-label="Primary">
-        <a href="#" class="brand">
-          <span class="brand-mark" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-              <path d="M13.2 2.5C13.2 2.5 19.5 7.9 19.5 14.3C19.5 18.6 16.2 21.8 12 21.8C7.8 21.8 4.5 18.6 4.5 14.3C4.5 11.2 6.4 8.6 8.4 6.8C8.3 8.7 9.1 10.2 10.4 10.9C9.9 7.8 11.4 4.6 13.2 2.5Z" fill="#D95B26"/>
-              <path d="M12.2 11C12.2 11 15.5 13.6 15.5 16.7C15.5 18.8 13.9 20.4 12 20.4C10.1 20.4 8.5 18.8 8.5 16.7C8.5 15.2 9.4 14 10.4 13.2C10.3 14.1 10.8 14.9 11.4 15.2C11.2 13.8 11.6 12.1 12.2 11Z" fill="#F5B971"/>
-            </svg>
-          </span>
-          <span>Fireworx</span>
-        </a>
-
-        <div class="nav-actions">
-          <span class="nav-location">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
-              <circle cx="12" cy="10" r="3"/>
-            </svg>
-            Knysna
-          </span>
-          <a
-            class="btn btn-whatsapp btn-sm"
-            href="https://wa.me/27823534530?text=Hi%20Fireworx%2C%20I%27d%20like%20to%20enquire%20about%20dry%20firewood%20in%20Knysna."
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            WhatsApp Us
-          </a>
-        </div>
-      </nav>
-
-      <div class="hero">
-        <div>
-          <div class="eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            Knysna &middot; Dry Firewood
-          </div>
-          <h1>Dry, seasoned firewood in Knysna.</h1>
-          <p class="hero-copy">
-            Quality dry Wattle, Gum, and Blackwood — ready to burn for braais, fireplaces, and wood stoves. Message us directly on WhatsApp to order or check availability.
-          </p>
-          <div class="hero-ctas">
-            <a
-              class="btn btn-whatsapp"
-              href="https://wa.me/27823534530?text=Hi%20Fireworx%2C%20I%27d%20like%20to%20enquire%20about%20dry%20firewood%20in%20Knysna."
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.78 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.2-.15.31-.29.48-.14.17-.31.38-.44.51-.14.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12 1 2.07 1.31 2.36 1.46.29.14.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.48.22.56.34.07.12.07.7-.17 1.38Z"/>
-              </svg>
-              WhatsApp 082 353 4530
-            </a>
-            <a class="btn btn-ghost-light" href="mailto:wood@fireworx.co.za?subject=Firewood%20Enquiry%20-%20Fireworx">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect width="20" height="16" x="2" y="4" rx="2"/>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-              </svg>
-              wood@fireworx.co.za
-            </a>
-          </div>
-        </div>
-
-        <aside class="hero-card" aria-label="At a glance">
-          <div class="hero-card-title">At a Glance</div>
-          <ul class="quick-list">
-            <li>
-              <span class="quick-label">Wood Types</span>
-              <span class="quick-value">Wattle, Gum &amp; Blackwood</span>
-            </li>
-            <li>
-              <span class="quick-label">Condition</span>
-              <span class="quick-value">Dry &amp; Ready to Burn</span>
-            </li>
-            <li>
-              <span class="quick-label">Based In</span>
-              <span class="quick-value">Knysna</span>
-            </li>
-            <li>
-              <span class="quick-label">Business WhatsApp</span>
-              <span class="quick-value"><a href="https://wa.me/27823534530" target="_blank" rel="noopener noreferrer">082 353 4530</a></span>
-            </li>
-          </ul>
-        </aside>
-      </div>
-    </div>
-  </header>
-
   <main>
-    <section id="wood">
+    <section class="card-hero" aria-label="Fireworx Knysna">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="section-kicker">Our Firewood</div>
-            <h2>Three dependable dry woods.</h2>
+        <div class="card-grid">
+          <div class="logo-col">
+            <img
+              class="brand-logo"
+              src="assets/fireworx-logo.png"
+              alt="Fireworx — Premium Dry Firewood"
+              width="555"
+              height="350"
+            />
           </div>
-          <p class="section-sub">
-            Whether you’re lighting a weekend braai or warming the house for the evening, all our wood is dry and ready for the fire.
-          </p>
-        </div>
 
-        <div class="wood-grid">
-          <article class="wood-card">
-            <div class="wood-top">
-              <div class="wood-ring" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <circle cx="12" cy="12" r="9"/>
-                  <circle cx="12" cy="12" r="5"/>
-                  <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
-                </svg>
-              </div>
-              <span class="dry-badge">Dry Wood</span>
-            </div>
-            <h3>Wattle</h3>
-            <p>
-              Lights easily and burns hot with dependable, glowing coals. A popular all-rounder for braais and open fires.
-            </p>
-            <a
-              class="wood-link"
-              href="https://wa.me/27823534530?text=Hi%20Fireworx%2C%20I%27m%20interested%20in%20dry%20Wattle%20firewood."
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Enquire about Wattle
-              <span aria-hidden="true">&rarr;</span>
-            </a>
-          </article>
+          <div class="info-col">
+            <h1 class="kicker">Premium Dry Firewood</h1>
+            <div class="short-rule" aria-hidden="true"></div>
 
-          <article class="wood-card">
-            <div class="wood-top">
-              <div class="wood-ring" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <circle cx="12" cy="12" r="9"/>
-                  <circle cx="12" cy="12" r="5.5"/>
-                  <circle cx="12" cy="12" r="2"/>
-                </svg>
-              </div>
-              <span class="dry-badge">Dry Wood</span>
-            </div>
-            <h3>Gum</h3>
-            <p>
-              Dense, slow-burning hardwood that delivers steady, long-lasting heat — well suited for fireplaces and closed combustion stoves.
-            </p>
-            <a
-              class="wood-link"
-              href="https://wa.me/27823534530?text=Hi%20Fireworx%2C%20I%27m%20interested%20in%20dry%20Gum%20firewood."
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Enquire about Gum
-              <span aria-hidden="true">&rarr;</span>
-            </a>
-          </article>
+            <ul class="details-list">
+              <li>
+                <span class="detail-icon" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/>
+                  </svg>
+                </span>
+                <span>Knysna</span>
+              </li>
+              <li>
+                <span class="detail-icon" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2Z"/>
+                  </svg>
+                </span>
+                <a href="tel:+27823534530">082 353 4530</a>
+              </li>
+              <li>
+                <span class="detail-icon" aria-hidden="true">
+                  <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9.5"/>
+                    <path d="M2.5 12h19"/>
+                    <path d="M12 2.5a14.5 14.5 0 0 1 0 19 14.5 14.5 0 0 1 0-19Z"/>
+                    <path d="M4.6 7.5h14.8"/>
+                    <path d="M4.6 16.5h14.8"/>
+                  </svg>
+                </span>
+                <span>fireworx.co.za</span>
+              </li>
+            </ul>
 
-          <article class="wood-card">
-            <div class="wood-top">
-              <div class="wood-ring" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <circle cx="12" cy="12" r="9"/>
-                  <path d="M12 6a6 6 0 1 0 6 6"/>
-                  <circle cx="12" cy="12" r="2.2"/>
+            <div class="split-rule" aria-hidden="true"></div>
+            <p class="tagline">Dry firewood - delivered</p>
+
+            <div class="cta-row">
+              <a
+                class="btn btn-whatsapp"
+                href="https://wa.me/27823534530?text=Hi%20Fireworx%2C%20I%27d%20like%20to%20order%20or%20enquire%20about%20dry%20firewood%20in%20Knysna."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.78 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.2-.15.31-.29.48-.14.17-.31.38-.44.51-.14.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12 1 2.07 1.31 2.36 1.46.29.14.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.48.22.56.34.07.12.07.7-.17 1.38Z"/>
                 </svg>
-              </div>
-              <span class="dry-badge">Dry Wood</span>
+                WhatsApp Us
+              </a>
+              <a class="btn btn-outline" href="tel:+27823534530">
+                Call 082 353 4530
+              </a>
             </div>
-            <h3>Blackwood</h3>
-            <p>
-              Prized hardwood that burns cleanly and evenly with rich, lasting embers and a pleasant aroma — great for both braais and hearths.
-            </p>
-            <a
-              class="wood-link"
-              href="https://wa.me/27823534530?text=Hi%20Fireworx%2C%20I%27m%20interested%20in%20dry%20Blackwood%20firewood."
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Enquire about Blackwood
-              <span aria-hidden="true">&rarr;</span>
-            </a>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="contact-section">
+    <section class="wood-section" aria-label="Available firewood">
       <div class="container">
-        <div class="contact-panel">
-          <div class="contact-intro">
-            <div class="section-kicker">Get In Touch</div>
-            <h2>Order or enquire directly.</h2>
-            <p>
-              Send us a quick WhatsApp message with the wood type and quantity you’re looking for, or drop us an email and we’ll get right back to you.
-            </p>
-            <span class="location-pill">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
-                <circle cx="12" cy="10" r="3"/>
-              </svg>
-              Based in Knysna, Western Cape
-            </span>
-          </div>
+        <div class="wood-header">
+          <p class="wood-kicker">Available Wood</p>
+          <p class="wood-note">Seasoned, dry and ready to burn.</p>
+        </div>
 
-          <div class="contact-cards">
-            <div class="contact-row">
-              <div class="contact-info">
-                <div class="contact-icon wa" aria-hidden="true">
-                  <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.78 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.2-.15.31-.29.48-.14.17-.31.38-.44.51-.14.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12 1 2.07 1.31 2.36 1.46.29.14.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.48.22.56.34.07.12.07.7-.17 1.38Z"/>
-                  </svg>
-                </div>
-                <div>
-                  <div class="contact-label">Business WhatsApp</div>
-                  <div class="contact-value">082 353 4530</div>
-                </div>
-              </div>
-              <div class="contact-actions">
-                <a
-                  class="btn btn-whatsapp btn-sm"
-                  href="https://wa.me/27823534530?text=Hi%20Fireworx%2C%20I%27d%20like%20to%20enquire%20about%20dry%20firewood%20in%20Knysna."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Message
-                </a>
-                <button class="copy-btn" type="button" data-copy="0823534530">Copy</button>
-              </div>
-            </div>
+        <div class="wood-grid">
+          <article class="wood-card">
+            <h2>Wattle</h2>
+            <p>Easy to light with hot, reliable coals — great for braais and open fires.</p>
+            <a
+              class="wood-link"
+              href="https://wa.me/27823534530?text=Hi%20Fireworx%2C%20I%27d%20like%20to%20enquire%20about%20dry%20Wattle%20firewood."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp for Wattle <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
 
-            <div class="contact-row">
-              <div class="contact-info">
-                <div class="contact-icon mail" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <rect width="20" height="16" x="2" y="4" rx="2"/>
-                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-                  </svg>
-                </div>
-                <div>
-                  <div class="contact-label">Email</div>
-                  <div class="contact-value">wood@fireworx.co.za</div>
-                </div>
-              </div>
-              <div class="contact-actions">
-                <a class="btn btn-subtle btn-sm" href="mailto:wood@fireworx.co.za?subject=Firewood%20Enquiry%20-%20Fireworx">
-                  Email
-                </a>
-                <button class="copy-btn" type="button" data-copy="wood@fireworx.co.za">Copy</button>
-              </div>
-            </div>
-          </div>
+          <article class="wood-card">
+            <h2>Gum</h2>
+            <p>Dense, slow-burning hardwood for steady heat in fireplaces and wood stoves.</p>
+            <a
+              class="wood-link"
+              href="https://wa.me/27823534530?text=Hi%20Fireworx%2C%20I%27d%20like%20to%20enquire%20about%20dry%20Gum%20firewood."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp for Gum <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <article class="wood-card">
+            <h2>Blackwood</h2>
+            <p>Clean-burning hardwood with rich, long-lasting embers for braais and hearths.</p>
+            <a
+              class="wood-link"
+              href="https://wa.me/27823534530?text=Hi%20Fireworx%2C%20I%27d%20like%20to%20enquire%20about%20dry%20Blackwood%20firewood."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp for Blackwood <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
         </div>
       </div>
     </section>
@@ -859,28 +487,12 @@
   <footer>
     <div class="container footer-inner">
       <span>&copy; <span id="year">2026</span> Fireworx &middot; Knysna</span>
-      <span>Dry Wattle, Gum &amp; Blackwood &middot; <a href="mailto:wood@fireworx.co.za">wood@fireworx.co.za</a></span>
+      <span>Dry Wattle, Gum &amp; Blackwood &middot; <a href="tel:+27823534530">082 353 4530</a></span>
     </div>
   </footer>
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
-
-    document.querySelectorAll("[data-copy]").forEach((btn) => {
-      btn.addEventListener("click", async () => {
-        const value = btn.getAttribute("data-copy");
-        try {
-          await navigator.clipboard.writeText(value);
-          const prev = btn.textContent;
-          btn.textContent = "Copied";
-          setTimeout(() => {
-            btn.textContent = prev;
-          }, 1600);
-        } catch {
-          window.prompt("Copy to clipboard:", value);
-        }
-      });
-    });
   </script>
 </body>
 </html>
